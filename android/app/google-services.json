@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1075430813272",
+    "project_id": "fir-authbloc-2869e",
+    "storage_bucket": "fir-authbloc-2869e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075430813272:android:eb4a86f3003ad2d060e42d",
+        "android_client_info": {
+          "package_name": "com.example.login_with_bloc_base"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1075430813272-mqc66ccujqsdlluo5spum6l9n2et5dk3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALmCzPQYacv2cb8yDZf68GhN0gQBI3bYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1075430813272-mqc66ccujqsdlluo5spum6l9n2et5dk3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
